@@ -1,2 +1,2 @@
-# location-facile
-Application de location immobilière
+# Domicile
+Location appartement particulier
